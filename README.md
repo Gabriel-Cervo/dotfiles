@@ -24,7 +24,7 @@ Configurações portáveis gerenciadas com [**chezmoi**](https://www.chezmoi.io/
    ```
 2. Aplique os dotfiles:
    ```zsh
-   chezmoi init --apply <URL-DO-SEU-REPO>
+   chezmoi init --apply https://github.com/Gabriel-Cervo/dotfiles.git
    ```
 3. Instale os runtimes configurados no `mise`:
    ```zsh
@@ -45,7 +45,7 @@ Configurações portáveis gerenciadas com [**chezmoi**](https://www.chezmoi.io/
    ```
 2. Aplique os dotfiles:
    ```powershell
-   chezmoi init --apply <URL-DO-SEU-REPO>
+   chezmoi init --apply https://github.com/Gabriel-Cervo/dotfiles.git
    ```
    > Se sua pasta `Documents` estiver redirecionada pelo OneDrive, ajuste ou aponte seu `$PROFILE` para o arquivo gerado.
 3. Instale os runtimes configurados no `mise`:
