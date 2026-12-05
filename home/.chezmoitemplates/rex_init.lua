@@ -1,0 +1,2 @@
+-- Rex configuration
+-- Docs: run `rex config --help`, `rex keymap`, `rex actions`

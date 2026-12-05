@@ -1,0 +1,16 @@
+{{- if eq .chezmoi.os "windows" }}
+.zshenv
+.zprofile
+.zshrc
+.config/zsh
+.config/zsh/**
+.zsh
+.zsh/**
+.config/rex
+.config/rex/**
+{{- else }}
+AppData
+AppData/**
+Documents
+Documents/**
+{{- end }}

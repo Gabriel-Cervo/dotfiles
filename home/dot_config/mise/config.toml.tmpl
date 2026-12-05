@@ -1,0 +1,12 @@
+# Global runtimes managed by mise (https://mise.jdx.dev)
+[tools]
+node = "lts"
+bun = "latest"
+python = "3.13"
+uv = "latest"
+{{- if ne .chezmoi.os "windows" }}
+ruby = "latest"
+{{- end }}
+
+[settings]
+idiomatic_version_file_enable_tools = ["node", "ruby", "python"]

@@ -1,0 +1,17 @@
+# ~/.zshrc — interactive zsh entrypoint (managed by chezmoi)
+
+_zsh_cfg="${XDG_CONFIG_HOME:-$HOME/.config}/zsh"
+
+source "$_zsh_cfg/env.zsh"
+source "$_zsh_cfg/options.zsh"
+source "$_zsh_cfg/history.zsh"
+source "$_zsh_cfg/completions.zsh"
+source "$_zsh_cfg/keybindings.zsh"
+source "$_zsh_cfg/tools.zsh"
+source "$_zsh_cfg/prompt.zsh"
+source "$_zsh_cfg/plugins.zsh"
+
+# Optional machine-specific overrides (not tracked in dotfiles)
+[[ -f "$_zsh_cfg/local.zsh" ]] && source "$_zsh_cfg/local.zsh"
+
+unset _zsh_cfg
