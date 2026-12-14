@@ -3,3 +3,15 @@ export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
 export XDG_DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
 export XDG_CACHE_HOME="${XDG_CACHE_HOME:-$HOME/.cache}"
 export XDG_STATE_HOME="${XDG_STATE_HOME:-$HOME/.local/state}"
+
+# mise shims — resolve tool versions (Node, Python, Ruby…) in EVERY shell,
+# interactive or not. `mise activate` (tools.zsh) only hooks interactive zsh;
+# `zsh -c`, scripts and agents never read ~/.zshrc. Interactive shells still
+# win: activate prepends the resolved version ahead of the shims. Idempotent
+# so nested shells don't stack the same PATH entry.
+if [[ -d "$HOME/.local/share/mise/shims" ]]; then
+  case ":$PATH:" in
+    *":$HOME/.local/share/mise/shims:"*) ;;
+    *) PATH="$HOME/.local/share/mise/shims:$PATH"; export PATH ;;
+  esac
+fi
